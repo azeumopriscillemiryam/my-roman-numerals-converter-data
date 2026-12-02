@@ -2,18 +2,20 @@
 ***
 
 ## Task
-TODO - What is the problem? And where is the challenge?
-
+The goal of this project is to create a Python function that converts positive integers into their corresponding Roman numeral representations.
 ## Description
-TODO - How have you solved the problem?
+This project implements a Roman numerals converter using Python. It transforms integer values into Roman numerals by applying the standard conversion rules, including subtractive notation such as IV, IX, XL, XC, CD, and CM.
 
 ## Installation
-TODO - How to install your project? npm install? make? make re?
+Make sure Python 3 is installed on your computer. Clone or download this repository, then navigate to the project directory using your terminal. No external libraries are required.
 
 ## Usage
-TODO - How does it work?
+Import the my_roman_numerals_converter function into your Python script and pass an integer as an argument. The function returns the corresponding Roman numeral as a string. For example, 1990 returns MCMXC and 2026 returns MMXXVI.
+
 ```
-./my_project argument1 argument2
+Qwasar Reference
+
+This project is part of the Qwasar Data Science curriculum and is designed to practice Python functions, loops, conditional logic, and algorithm implementation.
 ```
 
 ### The Core Team
